@@ -1,148 +1,162 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=25&duration=3500&pause=1200&color=36BCF7&center=true&vCenter=true&width=850&height=60&lines=Decoding+Ideas%2C+One+Line+at+a+Time;Welcome+to+My+GitHub+Profile;I'm+Varsha+%7C+Aspiring+Software+Developer&repeat=true" alt="Typing SVG" />
-</p>
 
+<div align="center">
 
-<p align="center">
-  Passionate about coding, building projects and exploring new technologies.
-</p>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=25&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&height=60&lines=Decoding+Ideas%2C+One+Line+at+a+Time;Welcome+to+My+GitHub+Profile;I'm+Varsha+%7C+Aspiring+Software+Developer" alt="Typing SVG" />
+
+### Aspiring Software Developer | IT Student
+
+Passionate about coding, building projects, and exploring new technologies.
+
+</div>
 
 ---
 
-<h2 align="center">Explore My World</h2>
+## Explore My World
 
 <details>
-<summary><b>🔗 About Me</b></summary>
+<summary><b>About Me</b></summary>
 
-<br>
+I am a third-year Information Technology student passionate about software development and problem-solving.
 
-Just like a Circular Linked List, my learning journey never ends!
+- Interested in developing practical software applications.
+- Exploring Java, Python, and backend development.
+- Continuously learning new technologies and improving my programming skills.
+- Enjoy transforming ideas into functional applications.
 
-- Third-year Information Technology student
-- Interested in Software Engineering
-- Currently learning Java, Python and Backend Development
-- Enjoy building real-world applications
-- Continuously improving my problem-solving skills
+**My Learning Approach:**
 
-**My Learning Cycle:**
-
-`Learn → Practice → Build → Improve → Repeat`
+Learn → Build → Experiment → Improve
 
 </details>
 
 <details>
-<summary><b>💻 Technical Skills</b></summary>
-
-<br>
+<summary><b>Technical Skills</b></summary>
 
 **Programming Languages**
-`Java` `C` `C++` `Python`
+- Java
+- Python
+- C
+- C++
 
-**Frontend**
-`HTML` `CSS` `JavaScript` `React.js`
+**Frontend Development**
+- HTML
+- CSS
+- JavaScript
+- React.js
 
-**Backend**
-`Node.js`
+**Backend Development**
+- Python Flask
+- Node.js
 
-**Database**
-`MySQL` `MongoDB`
+**Databases**
+- MySQL
+- MongoDB
 
 **Tools**
-`Git` `GitHub` `Postman`
+- Git
+- GitHub
+- Postman
+- VS Code
 
 </details>
 
 ---
 
-<h2 align="center">✨ Discover My Projects</h2>
+## Discover My Projects
+
+<div align="center">
+
+<img src="./project-graph.svg" width="100%" alt="Project Overview Graph" />
+
+</div>
 
 <details>
-<summary><b>✈️ Qatar Airways Management</b></summary>
+<summary><b>Qatar Airways Management System</b></summary>
 
-<br>
+**Overview**
 
-**About**
+A console-based airline management application designed to manage flight information, passenger details, and ticket bookings.
 
-A console-based airline management application.
+**Technology Stack**
+- Java
+- MySQL
+- JDBC
 
-**Tech Stack**
-
-`Java` `MySQL` `JDBC`
-
-**Features**
-- Flight management
-- Passenger management
-- Booking management
-- Flight availability
+**Key Features**
+- Flight information management
+- Passenger record management
+- Ticket booking management
+- Flight availability checking
 
 </details>
 
 <details>
-<summary><b>💜 MindEase – Mental Wellness Mirror</b></summary>
+<summary><b>MindEase – Mental Wellness Mirror</b></summary>
 
-<br>
+**Overview**
 
-**About**
+A mental wellness application designed to encourage self-reflection and support emotional well-being through interactive features.
 
-A mental wellness application that encourages emotional well-being through interactive features.
+**Technology Stack**
+- Python
+- Flask
+- React.js
+- MongoDB
+- HTML, CSS, JavaScript
 
-**Tech Stack**
-
-`Python` `Flask` `React.js` `MongoDB` `HTML` `CSS` `JavaScript`
-
-**Features**
+**Key Features**
 - Mood tracking and visualization
-- AI chatbot
-- Breathing exercises
 - Interactive wellness activities
+- Breathing exercises
 - Music recommendations
-- Personalized affirmations
+- Affirmations and self-reflection
 
 </details>
 
 <details>
-<summary><b>🌸 Customer Segmentation</b></summary>
+<summary><b>Customer Segmentation</b></summary>
 
-<br>
+**Overview**
 
-**About**
+A machine learning project that groups customers based on their characteristics and purchasing patterns using clustering algorithms.
 
-A machine learning project for grouping customers based on their characteristics and behavioural patterns.
+**Technology Stack**
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
 
-**Tech Stack**
-
-`Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib`
-
-**Features**
-- Data preprocessing
+**Key Features**
+- Data preprocessing and analysis
 - K-Means clustering
 - K-Medoids clustering
 - DBSCAN clustering
 - Hierarchical clustering
-- Data visualization
+- Customer segment visualization
 
 </details>
 
 ---
 
-<h2 align="center">📬 Connect With Me</h2>
+## Connect With Me
 
-<p align="center">
-  Let's connect and grow together!
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/varsha-j-816286343/">
-    LinkedIn
-  </a>
-  &nbsp; | &nbsp;
-  <a href="mailto:varshaj.24it@kongu.edu">
-    Email
-  </a>
-</p>
+<a href="https://www.linkedin.com/in/varsha-j-816286343/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="mailto:varshaj.24it@kongu.edu">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+</a>
+
+</div>
 
 ---
 
-<p align="center">
-  <i>Every line of code is another step forward.</i>
-</p>
+<div align="center">
+
+*Every line of code is another step forward.*
+
+</div>
