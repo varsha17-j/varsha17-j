@@ -57,6 +57,64 @@ Tools:
 <details>
 
 
+<h2 align="center">✨ Discover My Projects</h2>
+
+<details>
+<summary>✈️ Qatar Airways Management | View Project</summary>
+
+### About
+A console-based airline management application.
+
+### Tech Stack
+`Java` `MySQL` `JDBC`
+
+### Features
+- Flight management
+- Passenger management
+- Booking management
+- Flight availability
+
+</details>
+
+<details>
+<summary>💜 MindEase | View Project</summary>
+
+### About
+A mental wellness application that encourages emotional well-being through interactive features.
+
+### Tech Stack
+`Python` `Flask` `React.js` `MongoDB` `HTML` `CSS` `JavaScript`
+
+### Features
+- Mood tracking and visualization
+- AI chatbot
+- Breathing exercises
+- Interactive wellness activities
+- Music recommendations
+- Personalized affirmations
+
+</details>
+
+<details>
+<summary>🌸 Customer Segmentation | View Project</summary>
+
+### About
+A machine learning application for grouping customers based on their characteristics and behaviour.
+
+### Tech Stack
+`Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib`
+
+### Features
+- Data preprocessing
+- K-Means clustering
+- K-Medoids clustering
+- DBSCAN clustering
+- Hierarchical clustering
+- Data visualization
+
+</details>
+
+
 <details>
 <summary><b>📬 Connect With Me</summary>
 
