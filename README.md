@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=25&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&height=60&lines=Decoding+Ideas%2C+One+Line+at+a+Time;Welcome+to+My+GitHub+Profile;I'm+Varsha" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=25&duration=2500&pause=1000&color=14B8A6&center=true&vCenter=true&width=850&height=60&lines=Decoding+Ideas%2C+One+Line+at+a+Time;Welcome+to+My+GitHub+Profile;I'm+Varsha" alt="Typing SVG" />
 
 ### IT Student
 
@@ -159,8 +159,8 @@ A machine learning project that identifies customer groups based on their charac
 <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
 </a>
 
-<a href="mailto:varshaj.24it@kongu.edu">
-<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=varshaj.24it@kongu.edu" target="_blank">
+  <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail" />
 </a>
 
 </div>
