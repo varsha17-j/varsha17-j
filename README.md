@@ -12,7 +12,7 @@
 <h2 align="center">Explore My World</h2>
 
 <details>
-<summary><b>🔗 About Me | Circular Linked List</b></summary>
+<summary><b>🔗 About Me</summary>
 
 <br>
 
@@ -31,7 +31,7 @@ Just like a Circular Linked List, my learning journey never ends!
 </details>
 
 <details>
-<summary><b>💻 Technical Skills | Hash Table</b></summary>
+<summary><b>💻 Technical Skills</summary>
 
 <br>
 
@@ -55,52 +55,10 @@ Tools:
 </details>
 
 <details>
-<summary><b>🚀 Projects | Stack</b></summary>
 
-<br>
-
-**My Project Stack (LIFO)**
-
-```text
-       TOP
-   ┌──────────────────────────┐
-   │ Qatar Airways Management │
-   ├──────────────────────────┤
-   │ MindEase                 │
-   │ Mental Wellness App      │
-   ├──────────────────────────┤
-   │ Customer Segmentation    │
-   └──────────────────────────┘
-      BOTTOM
-```
-
-- **Qatar Airways Management** – Airline management application.
-- **MindEase** – Mental wellness application with interactive features.
-- **Customer Segmentation** – Customer grouping using machine learning.
-
-</details>
 
 <details>
-<summary><b>🎓 Education | Tree Structure</b></summary>
-
-<br>
-
-```text
-       Information Technology
-                 |
-             Engineering
-                 |
-           Software Development
-                 |
-          Continuous Learning
-```
-
-Currently pursuing my third year in Information Technology.
-
-</details>
-
-<details>
-<summary><b>📬 Connect With Me | Queue</b></summary>
+<summary><b>📬 Connect With Me</summary>
 
 <br>
 
