@@ -116,6 +116,9 @@
   </text>
 
   <!-- MindEase -->
+  <a href="YOUR_MINDEASE_REPOSITORY_URL"
+   target="_blank">
+
   <rect x="385" y="280" width="230" height="115"
         rx="14" fill="#161B22"
         stroke="url(#mindGradient)" stroke-width="2"/>
@@ -138,7 +141,7 @@
     Python | Flask | React | MongoDB
   </text>
 
-  <!-- Customer Segmentation -->
+</a>  <!-- Customer Segmentation -->
   <rect x="715" y="280" width="230" height="115"
         rx="14" fill="#161B22"
         stroke="url(#customerGradient)" stroke-width="2"/>
