@@ -1,6 +1,6 @@
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Decoding+Ideas%2C+One+Line+at+a+Time;Welcome+to+My+GitHub+Profile;I'm+Varsha+%7C+Aspiring+Software+Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Decoding+Ideas%2C+One+Line+at+a+Time;Welcome+to+My+GitHub+Profile;I'm+Varsha+%7C+Aspiring+Software+Developer" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -12,7 +12,7 @@
 <h2 align="center">Explore My World</h2>
 
 <details>
-<summary><b>🔗 About Me</summary>
+<summary><b>🔗 About Me</b></summary>
 
 <br>
 
@@ -31,44 +31,45 @@ Just like a Circular Linked List, my learning journey never ends!
 </details>
 
 <details>
-<summary><b>💻 Technical Skills</summary>
+<summary><b>💻 Technical Skills</b></summary>
 
 <br>
 
-```text
-Programming Languages:
-    Java, C, C++, Python
+**Programming Languages**
+`Java` `C` `C++` `Python`
 
-Frontend:
-    HTML, CSS, JavaScript, React.js
+**Frontend**
+`HTML` `CSS` `JavaScript` `React.js`
 
-Backend:
-    Node.js
+**Backend**
+`Node.js`
 
-Database:
-    MySQL, MongoDB
+**Database**
+`MySQL` `MongoDB`
 
-Tools:
-    Git, GitHub, Postman
-```
+**Tools**
+`Git` `GitHub` `Postman`
 
 </details>
 
-<details>
-
+---
 
 <h2 align="center">✨ Discover My Projects</h2>
 
 <details>
-<summary>✈️ Qatar Airways Management | View Project</summary>
+<summary><b>✈️ Qatar Airways Management</b></summary>
 
-### About
+<br>
+
+**About**
+
 A console-based airline management application.
 
-### Tech Stack
+**Tech Stack**
+
 `Java` `MySQL` `JDBC`
 
-### Features
+**Features**
 - Flight management
 - Passenger management
 - Booking management
@@ -77,15 +78,19 @@ A console-based airline management application.
 </details>
 
 <details>
-<summary>💜 MindEase | View Project</summary>
+<summary><b>💜 MindEase – Mental Wellness Mirror</b></summary>
 
-### About
+<br>
+
+**About**
+
 A mental wellness application that encourages emotional well-being through interactive features.
 
-### Tech Stack
+**Tech Stack**
+
 `Python` `Flask` `React.js` `MongoDB` `HTML` `CSS` `JavaScript`
 
-### Features
+**Features**
 - Mood tracking and visualization
 - AI chatbot
 - Breathing exercises
@@ -96,15 +101,19 @@ A mental wellness application that encourages emotional well-being through inter
 </details>
 
 <details>
-<summary>🌸 Customer Segmentation | View Project</summary>
+<summary><b>🌸 Customer Segmentation</b></summary>
 
-### About
-A machine learning application for grouping customers based on their characteristics and behaviour.
+<br>
 
-### Tech Stack
+**About**
+
+A machine learning project for grouping customers based on their characteristics and behavioural patterns.
+
+**Tech Stack**
+
 `Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib`
 
-### Features
+**Features**
 - Data preprocessing
 - K-Means clustering
 - K-Medoids clustering
@@ -114,18 +123,23 @@ A machine learning application for grouping customers based on their characteris
 
 </details>
 
+---
 
-<details>
-<summary><b>📬 Connect With Me</summary>
+<h2 align="center">📬 Connect With Me</h2>
 
-<br>
+<p align="center">
+  Let's connect and grow together!
+</p>
 
-Let's connect and grow together!
-
-- **LinkedIn:** [Varsha](https://www.linkedin.com/in/varsha-j-816286343/)
-- **Email:** varshaj.24it@kongu.edu
-
-</details>
+<p align="center">
+  <a href="https://www.linkedin.com/in/varsha-j-816286343/">
+    LinkedIn
+  </a>
+  &nbsp; | &nbsp;
+  <a href="mailto:varshaj.24it@kongu.edu">
+    Email
+  </a>
+</p>
 
 ---
 
