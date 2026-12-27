@@ -66,9 +66,11 @@ Learn → Build → Experiment → Improve
 
 ## Discover My Projects
 
-<div align="center">
-  <img src="./project-graph.svg" width="100%" alt="Project Overview Graph"/>
-</div>
+<p align="center">
+  <img src="./project-graph.svg"
+       width="100%"
+       alt="Project Overview Graph"/>
+</p>
 
 <details>
 <summary><b>Qatar Airways Management System</b></summary>
