@@ -32,8 +32,10 @@
     </filter>
   </defs>
 
+  <!-- Background -->
   <rect width="1000" height="470" rx="18" fill="#0D1117"/>
 
+  <!-- Main Heading -->
   <text x="500" y="48" text-anchor="middle"
         fill="#FFFFFF" font-size="25"
         font-family="Arial" font-weight="bold">
@@ -116,9 +118,6 @@
   </text>
 
   <!-- MindEase -->
-  <a href="YOUR_MINDEASE_REPOSITORY_URL"
-   target="_blank">
-
   <rect x="385" y="280" width="230" height="115"
         rx="14" fill="#161B22"
         stroke="url(#mindGradient)" stroke-width="2"/>
@@ -141,7 +140,7 @@
     Python | Flask | React | MongoDB
   </text>
 
-</a>  <!-- Customer Segmentation -->
+  <!-- Customer Segmentation -->
   <rect x="715" y="280" width="230" height="115"
         rx="14" fill="#161B22"
         stroke="url(#customerGradient)" stroke-width="2"/>
@@ -164,6 +163,7 @@
     Python | Scikit-learn
   </text>
 
+  <!-- Footer -->
   <text x="500" y="440" text-anchor="middle"
         fill="#6E7681" font-size="12"
         font-family="Arial">
