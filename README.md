@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=25&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&height=60&lines=Decoding+Ideas%2C+One+Line+at+a+Time;Welcome+to+My+GitHub+Profile;I'm+Varsha+%7C+Aspiring+Software+Developer" alt="Typing SVG" />
@@ -62,76 +61,78 @@ Learn → Build → Experiment → Improve
 
 ---
 
+
+---
+
 ## Discover My Projects
 
 <div align="center">
-
-<img src="./project-graph.svg" width="100%" alt="Project Overview Graph" />
-
+  <img src="./project-graph.svg" width="100%" alt="Project Overview Graph"/>
 </div>
 
 <details>
 <summary><b>Qatar Airways Management System</b></summary>
 
-**Overview**
+### Project Overview
+A console-based airline management application designed to handle flight information, passenger records, and ticket bookings.
 
-A console-based airline management application designed to manage flight information, passenger details, and ticket bookings.
-
-**Technology Stack**
+### Technology Stack
 - Java
 - MySQL
 - JDBC
 
-**Key Features**
+### Key Features
 - Flight information management
 - Passenger record management
 - Ticket booking management
 - Flight availability checking
 
+### Repository
+[View Project Repository](YOUR_QATAR_REPOSITORY_URL)
+
 </details>
 
 <details>
-<summary>
-  <a href="https://github.com/varsha17-j/MindEase">
-    <b>MindEase – Mental Wellness Mirror</b>
-  </a>
-</summary>
+<summary><b>MindEase – Mental Wellness Mirror</b></summary>
 
-**Overview**
-
+### Project Overview
 A mental wellness application designed to encourage self-reflection and support emotional well-being through interactive features.
 
-**Technology Stack**
+### Technology Stack
 - Python
 - Flask
 - React.js
 - MongoDB
-- HTML, CSS, JavaScript
+- HTML
+- CSS
+- JavaScript
 
-**Key Features**
+### Key Features
 - Mood tracking and visualization
 - Interactive wellness activities
 - Breathing exercises
 - Music recommendations
 - Affirmations and self-reflection
 
+### Repository
+[View MindEase Repository]([YOUR_MINDEASE_REPOSITORY_URL](https://github.com/varsha17-j/MindEase))
+
 </details>
 
 <details>
 <summary><b>Customer Segmentation</b></summary>
 
-**Overview**
+### Project Overview
+A machine learning project that identifies customer groups based on their characteristics and purchasing patterns using clustering algorithms.
 
-A machine learning project that groups customers based on their characteristics and purchasing patterns using clustering algorithms.
-
-**Technology Stack**
+### Technology Stack
 - Python
 - Pandas
 - NumPy
 - Scikit-learn
 - Matplotlib
 
-**Key Features**
+### Key Features
 - Data preprocessing and analysis
 - K-Means clustering
 - K-Medoids clustering
@@ -139,7 +140,12 @@ A machine learning project that groups customers based on their characteristics 
 - Hierarchical clustering
 - Customer segment visualization
 
+### Repository
+[View Project Repository](YOUR_CUSTOMER_SEGMENTATION_REPOSITORY_URL)
+
 </details>
+
+---
 
 ---
 
