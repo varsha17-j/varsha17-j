@@ -4,7 +4,7 @@
 
 ### IT Student
 
-Passionate about coding, building projects, and exploring new technologies.
+Passionate about coding, building projects and exploring new technologies.
 
 </div>
 
