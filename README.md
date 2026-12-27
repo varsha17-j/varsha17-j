@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=25&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&height=60&lines=Decoding+Ideas%2C+One+Line+at+a+Time;Welcome+to+My+GitHub+Profile;I'm+Varsha+%7C+Aspiring+Software+Developer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=25&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&height=60&lines=Decoding+Ideas%2C+One+Line+at+a+Time;Welcome+to+My+GitHub+Profile;I'm+Varsha" alt="Typing SVG" />
 
-### Aspiring Software Developer | IT Student
+### IT Student
 
 Passionate about coding, building projects, and exploring new technologies.
 
