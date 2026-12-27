@@ -92,7 +92,7 @@ A console-based airline management application designed to manage flight informa
 
 <details>
 <summary>
-  <a href="[YOUR_MINDEASE_REPOSITORY_URL](https://github.com/varsha17-j/MindEase)">
+  <a href="https://github.com/varsha17-j/MindEase">
     <b>MindEase – Mental Wellness Mirror</b>
   </a>
 </summary>
