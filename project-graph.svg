@@ -1,71 +1,170 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460">
-<defs>
-  <linearGradient id="bg" x2="1" y2="1">
-    <stop stop-color="#090e27"/>
-    <stop offset="1" stop-color="#291044"/>
-  </linearGradient>
-  <filter id="glow">
-    <feGaussianBlur stdDeviation="5" result="b"/>
-    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-  </filter>
-</defs>
+<svg width="1000" height="470" viewBox="0 0 1000 470"
+     xmlns="http://www.w3.org/2000/svg">
 
-<rect width="800" height="460" rx="24" fill="url(#bg)"/>
+  <defs>
+    <linearGradient id="mainGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#36BCF7"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
 
-<g stroke-width="3" fill="none" filter="url(#glow)">
-  <path d="M400 135 L145 275" stroke="#35e5ff" stroke-dasharray="10 10">
-    <animate attributeName="stroke-dashoffset" from="0" to="-80" dur="2s" repeatCount="indefinite"/>
-  </path>
-  <path d="M400 135 L400 275" stroke="#bd80ff" stroke-dasharray="10 10">
-    <animate attributeName="stroke-dashoffset" from="0" to="-80" dur="2s" repeatCount="indefinite"/>
-  </path>
-  <path d="M400 135 L655 275" stroke="#ff70bd" stroke-dasharray="10 10">
-    <animate attributeName="stroke-dashoffset" from="0" to="-80" dur="2s" repeatCount="indefinite"/>
-  </path>
-</g>
+    <linearGradient id="qatarGradient">
+      <stop offset="0%" stop-color="#36BCF7"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
 
-<g filter="url(#glow)">
-  <rect x="280" y="45" width="240" height="90" rx="20" fill="#18284d" stroke="#35e5ff" stroke-width="2"/>
-  <rect x="45" y="275" width="200" height="105" rx="18" fill="#103c53" stroke="#35e5ff" stroke-width="2"/>
-  <rect x="300" y="275" width="200" height="105" rx="18" fill="#39204f" stroke="#bd80ff" stroke-width="2"/>
-  <rect x="555" y="275" width="200" height="105" rx="18" fill="#50223f" stroke="#ff70bd" stroke-width="2"/>
-</g>
+    <linearGradient id="mindGradient">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
 
-<g fill="white" text-anchor="middle" font-family="Verdana">
-  <text x="400" y="83" font-size="21" font-weight="bold">PROJECT UNIVERSE</text>
-  <text x="400" y="110" font-size="13" fill="#9deaff">Explore • Discover • Create</text>
+    <linearGradient id="customerGradient">
+      <stop offset="0%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#DB2777"/>
+    </linearGradient>
 
-  <text x="145" y="320" font-size="15" font-weight="bold">Qatar Airways</text>
-  <text x="145" y="345" font-size="14">Management</text>
-  <text x="400" y="325" font-size="19" font-weight="bold">MindEase</text>
-  <text x="400" y="350" font-size="14">Mental Wellness</text>
-  <text x="655" y="320" font-size="15" font-weight="bold">Customer</text>
-  <text x="655" y="345" font-size="14">Segmentation</text>
-</g>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
 
-<g>
-  <circle r="5" fill="#35e5ff">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M400 135 L145 275"/>
+  <rect width="1000" height="470" rx="18" fill="#0D1117"/>
+
+  <text x="500" y="48" text-anchor="middle"
+        fill="#FFFFFF" font-size="25"
+        font-family="Arial" font-weight="bold">
+    PROJECT UNIVERSE
+  </text>
+
+  <text x="500" y="73" text-anchor="middle"
+        fill="#8B949E" font-size="13"
+        font-family="Arial">
+    Exploring Ideas Through Software Development
+  </text>
+
+  <!-- Central Node -->
+  <rect x="355" y="105" width="290" height="75" rx="14"
+        fill="#161B22" stroke="url(#mainGradient)"
+        stroke-width="2"/>
+
+  <text x="500" y="136" text-anchor="middle"
+        fill="#FFFFFF" font-size="20"
+        font-family="Arial" font-weight="bold">
+    MY PROJECTS
+  </text>
+
+  <text x="500" y="157" text-anchor="middle"
+        fill="#9CA3AF" font-size="12"
+        font-family="Arial">
+    Design | Develop | Innovate
+  </text>
+
+  <!-- Connecting Lines -->
+  <path d="M500 180 V215 H170 V280"
+        fill="none" stroke="#36BCF7"
+        stroke-width="2" opacity="0.8"/>
+
+  <path d="M500 180 V280"
+        fill="none" stroke="#A78BFA"
+        stroke-width="2" opacity="0.8"/>
+
+  <path d="M500 215 H830 V280"
+        fill="none" stroke="#F472B6"
+        stroke-width="2" opacity="0.8"/>
+
+  <!-- Animated Particles -->
+  <circle r="5" fill="#36BCF7" filter="url(#glow)">
+    <animateMotion dur="3s" repeatCount="indefinite"
+      path="M500 180 V215 H170 V280"/>
   </circle>
-  <circle r="5" fill="#bd80ff">
-    <animateMotion dur="2s" repeatCount="indefinite" path="M400 135 L400 275"/>
-  </circle>
-  <circle r="5" fill="#ff70bd">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M400 135 L655 275"/>
-  </circle>
-</g>
 
-<g fill="none" stroke-width="2">
-  <circle cx="145" cy="327" r="59" stroke="#35e5ff" opacity=".5">
-    <animate attributeName="r" values="54;63;54" dur="2s" repeatCount="indefinite"/>
+  <circle r="5" fill="#A78BFA" filter="url(#glow)">
+    <animateMotion dur="3s" repeatCount="indefinite"
+      path="M500 180 V280"/>
   </circle>
-  <circle cx="400" cy="327" r="59" stroke="#bd80ff" opacity=".5">
-    <animate attributeName="r" values="54;63;54" dur="2.4s" repeatCount="indefinite"/>
+
+  <circle r="5" fill="#F472B6" filter="url(#glow)">
+    <animateMotion dur="3s" repeatCount="indefinite"
+      path="M500 180 V215 H830 V280"/>
   </circle>
-  <circle cx="655" cy="327" r="59" stroke="#ff70bd" opacity=".5">
-    <animate attributeName="r" values="54;63;54" dur="2.2s" repeatCount="indefinite"/>
-  </circle>
-</g>
+
+  <!-- Qatar Airways -->
+  <rect x="55" y="280" width="230" height="115"
+        rx="14" fill="#161B22"
+        stroke="url(#qatarGradient)" stroke-width="2"/>
+
+  <text x="170" y="320" text-anchor="middle"
+        fill="#36BCF7" font-size="18"
+        font-family="Arial" font-weight="bold">
+    Qatar Airways
+  </text>
+
+  <text x="170" y="346" text-anchor="middle"
+        fill="#C9D1D9" font-size="13"
+        font-family="Arial">
+    Management System
+  </text>
+
+  <text x="170" y="370" text-anchor="middle"
+        fill="#8B949E" font-size="12"
+        font-family="Arial">
+    Java | MySQL | JDBC
+  </text>
+
+  <!-- MindEase -->
+  <rect x="385" y="280" width="230" height="115"
+        rx="14" fill="#161B22"
+        stroke="url(#mindGradient)" stroke-width="2"/>
+
+  <text x="500" y="320" text-anchor="middle"
+        fill="#A78BFA" font-size="18"
+        font-family="Arial" font-weight="bold">
+    MindEase
+  </text>
+
+  <text x="500" y="346" text-anchor="middle"
+        fill="#C9D1D9" font-size="13"
+        font-family="Arial">
+    Mental Wellness Mirror
+  </text>
+
+  <text x="500" y="370" text-anchor="middle"
+        fill="#8B949E" font-size="12"
+        font-family="Arial">
+    Python | Flask | React | MongoDB
+  </text>
+
+  <!-- Customer Segmentation -->
+  <rect x="715" y="280" width="230" height="115"
+        rx="14" fill="#161B22"
+        stroke="url(#customerGradient)" stroke-width="2"/>
+
+  <text x="830" y="320" text-anchor="middle"
+        fill="#F472B6" font-size="18"
+        font-family="Arial" font-weight="bold">
+    Customer Segmentation
+  </text>
+
+  <text x="830" y="346" text-anchor="middle"
+        fill="#C9D1D9" font-size="13"
+        font-family="Arial">
+    Machine Learning
+  </text>
+
+  <text x="830" y="370" text-anchor="middle"
+        fill="#8B949E" font-size="12"
+        font-family="Arial">
+    Python | Scikit-learn
+  </text>
+
+  <text x="500" y="440" text-anchor="middle"
+        fill="#6E7681" font-size="12"
+        font-family="Arial">
+    Building Solutions Through Continuous Learning
+  </text>
 
 </svg>
