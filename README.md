@@ -117,7 +117,7 @@ A mental wellness application designed to encourage self-reflection and support 
 - Affirmations and self-reflection
 
 ### Repository
-[View MindEase Repository]([YOUR_MINDEASE_REPOSITORY_URL](https://github.com/varsha17-j/MindEase))
+([YOUR_MINDEASE_REPOSITORY_URL](https://github.com/varsha17-j/MindEase))
 
 </details>
 
